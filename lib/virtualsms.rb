@@ -400,8 +400,7 @@ class VirtualSMS
   end
 
   # List platform-tier services available in a country with stock + retail
-  # price. Public. Explicit field allowlist: never forwards an internal
-  # supplier-code field the backend response may include.
+  # price. Public. Explicit field allowlist: returns only the documented fields.
   def rentals_services(country_code:, duration_hours: 24)
     raw = http_request(:get, '/rentals/services', params: { country_code: country_code, duration: duration_hours })
     items = raw.is_a?(Array) ? raw : []

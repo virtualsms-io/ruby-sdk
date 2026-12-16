@@ -275,8 +275,6 @@ bundle install
 bundle exec rake test
 ```
 
-Run `sh scripts/check-positioning.sh` before committing copy changes. It fails on stale service or country counts and other banned positioning wording.
-
 ## License
 
 MIT

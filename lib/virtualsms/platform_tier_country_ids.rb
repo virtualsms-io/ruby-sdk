@@ -6,8 +6,7 @@ class VirtualSMS
   # rentals endpoint resolves country_code server-side. Not every ISO code
   # the platform lists elsewhere is rental-capable on this tier; a country
   # missing from this table means it isn't available for platform-tier
-  # rentals. Ported byte-for-byte from the internal MCP client's
-  # PLATFORM_TIER_COUNTRY_IDS table so this SDK never drifts from it.
+  # rentals. Same table as the MCP server's PLATFORM_TIER_COUNTRY_IDS.
   PLATFORM_TIER_COUNTRY_IDS = {
     'RU' => 0, 'UA' => 1, 'KZ' => 2, 'CN' => 3, 'PH' => 4, 'MM' => 5, 'ID' => 6, 'MY' => 7, 'KE' => 8, 'TZ' => 9,
     'VN' => 10, 'KG' => 11, 'IL' => 13, 'HK' => 14, 'PL' => 15, 'GB' => 16, 'MG' => 17, 'CD' => 18, 'NG' => 19,
